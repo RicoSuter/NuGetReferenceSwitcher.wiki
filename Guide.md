@@ -1,5 +1,3 @@
-# Guide
-
 This guide shows how this extension is meant to be used. 
 
 ## Starting point
