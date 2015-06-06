@@ -6,7 +6,7 @@ Open a solution which contains projects with installed NuGet packages. It's not 
 
 ![](http://rsuter.com/Upload/NuGetReferenceSwitcher/01.png)
 
-!! 1. Switch from NuGet references to Project references
+## 1. Switch from NuGet references to Project references
 
 Open the **Tools** menu and select **Switch NuGet and Project references**: 
 
