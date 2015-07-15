@@ -38,5 +38,5 @@ After development and before committing to the VCS, switch back to the original 
 
 After restoring the references, the solution most probably does not compile because the project references the original, old NuGet DLLs. You have to create new NuGet packages based on the changes in the NuGet library projects and update the projects which reference these NuGet packages. After doing that, the solution should compile again... 
 
-**Tip:** If you have lots of projects, you can use the [Project Dependency Browser](https://projectdependencybrowser.codeplex.com) application to find projects which depend on a given NuGet package.
+**Tip:** If you have lots of projects, you can use the [Project Dependency Browser](http://projectdependencybrowser.org) application to find projects which depend on a given NuGet package.
 
